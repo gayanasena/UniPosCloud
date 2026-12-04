@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{1B954737-CA8A-4EB1-95E7-378A2A421A28}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversalPOS.Domain", "src\UniversalPOS.Domain\UniversalPOS.Domain.csproj", "{D58884E3-E9D5-4D3D-B475-B71EDA5BC4B0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversalPOS.Application", "src\UniversalPOS.Application\UniversalPOS.Application.csproj", "{6BE26F3D-98E0-4CF4-9F1A-9FB1D02CD669}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversalPOS.Infrastructure", "src\UniversalPOS.Infrastructure\UniversalPOS.Infrastructure.csproj", "{93991340-A85C-4E12-B679-72284DF3282B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversalPOS.Api", "src\UniversalPOS.Api\UniversalPOS.Api.csproj", "{94379852-77A8-4987-94CC-A40E2201A68F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0A38CC2D-E6C0-4B5D-80A1-7F4ED373195A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversalPOS.Domain.Tests", "tests\UniversalPOS.Domain.Tests\UniversalPOS.Domain.Tests.csproj", "{F183FB44-C09D-497A-887F-87ED592ED960}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D58884E3-E9D5-4D3D-B475-B71EDA5BC4B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D58884E3-E9D5-4D3D-B475-B71EDA5BC4B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D58884E3-E9D5-4D3D-B475-B71EDA5BC4B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D58884E3-E9D5-4D3D-B475-B71EDA5BC4B0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6BE26F3D-98E0-4CF4-9F1A-9FB1D02CD669}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6BE26F3D-98E0-4CF4-9F1A-9FB1D02CD669}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6BE26F3D-98E0-4CF4-9F1A-9FB1D02CD669}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6BE26F3D-98E0-4CF4-9F1A-9FB1D02CD669}.Release|Any CPU.Build.0 = Release|Any CPU
+		{93991340-A85C-4E12-B679-72284DF3282B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93991340-A85C-4E12-B679-72284DF3282B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93991340-A85C-4E12-B679-72284DF3282B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93991340-A85C-4E12-B679-72284DF3282B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{94379852-77A8-4987-94CC-A40E2201A68F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94379852-77A8-4987-94CC-A40E2201A68F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94379852-77A8-4987-94CC-A40E2201A68F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94379852-77A8-4987-94CC-A40E2201A68F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F183FB44-C09D-497A-887F-87ED592ED960}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F183FB44-C09D-497A-887F-87ED592ED960}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F183FB44-C09D-497A-887F-87ED592ED960}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F183FB44-C09D-497A-887F-87ED592ED960}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D58884E3-E9D5-4D3D-B475-B71EDA5BC4B0} = {1B954737-CA8A-4EB1-95E7-378A2A421A28}
+		{6BE26F3D-98E0-4CF4-9F1A-9FB1D02CD669} = {1B954737-CA8A-4EB1-95E7-378A2A421A28}
+		{93991340-A85C-4E12-B679-72284DF3282B} = {1B954737-CA8A-4EB1-95E7-378A2A421A28}
+		{94379852-77A8-4987-94CC-A40E2201A68F} = {1B954737-CA8A-4EB1-95E7-378A2A421A28}
+		{F183FB44-C09D-497A-887F-87ED592ED960} = {0A38CC2D-E6C0-4B5D-80A1-7F4ED373195A}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+*.user
+*.db
+*.db-shm
+*.db-wal
+backend/src/UniversalPOS.Api/data/
+web/node_modules/
+web/dist/
+web/.angular/
+.DS_Store
